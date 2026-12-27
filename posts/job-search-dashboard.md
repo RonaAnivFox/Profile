@@ -5,7 +5,7 @@ date: 2026-12-27
 lang: en
 tags: job-search, ai, how-i-work
 cover: media/job-search-dashboard/cover.png
-coverAlt: A diagram. Job boards, email alerts and my criteria flow into Claude, and from there to a dashboard, call prep and a page for friends.
+coverAlt: Illustration in the colors of my dashboard. Six job cards circle a spinning spiral, next to the words So many jobs, one spinning head.
 ---
 
 I started looking for a new job, and within a minute, my head was spinning. So many job boards. So many channels to track and manage at once.
