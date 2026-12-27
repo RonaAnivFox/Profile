@@ -1,0 +1,31 @@
+:root{--ink:#25262A;--soft:#62666E;--rule:#E3E4E8;--line:#A9ACB4;--blue:#2747F5;--bg:#FAFAFA}
+*{box-sizing:border-box;margin:0}
+body{font:400 18px/1.65 Geist,system-ui,-apple-system,'Segoe UI',Arial,sans-serif;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased}
+.top{position:sticky;top:0;z-index:2;display:flex;justify-content:space-between;align-items:center;min-height:68px;padding:12px max(24px,calc(50vw - 440px));background:var(--bg);border-bottom:1px solid var(--rule);font-size:16px;font-weight:500}
+.top a{color:var(--ink);text-decoration:none}
+.top .all{display:flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid var(--line);border-radius:6px;font-size:15px}
+.top .all:hover{border-color:var(--ink)}
+main{max-width:720px;margin:0 auto;padding:36px 24px 72px}
+h1{font-weight:500;font-size:28px;line-height:1.25;letter-spacing:-.02em;text-wrap:balance}
+h2{font-weight:500;font-size:22px;line-height:1.3;letter-spacing:-.02em;margin-top:44px}
+h3{font-weight:500;font-size:19px;margin-top:32px}
+[dir=rtl] :is(h1,h2,h3){letter-spacing:0}
+.date,.tags,time{color:var(--soft);font-size:15px}
+.tags{margin-top:12px;color:#2F5597}
+.tags span{margin-inline-end:10px}
+.cover{display:block;margin:24px 0 28px}
+article img{display:block;width:100%;height:auto;border:1px solid var(--rule);border-radius:8px}
+article h1~p,article ul,article ol,article blockquote,article pre{margin-top:18px}
+article h1{margin-top:28px}
+article ul,article ol{padding-inline-start:26px}
+blockquote{border-inline-start:3px solid var(--blue);background:#EEF1FE;border-radius:0 8px 8px 0;padding:16px 20px}
+[dir=rtl] blockquote{border-radius:8px 0 0 8px}
+pre{overflow-x:auto;background:#EEEFF2;padding:16px;border-radius:8px;font-size:15px}
+strong{font-weight:600}
+a{color:var(--blue);text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
+.posts{list-style:none;padding:0;margin-top:24px}
+.posts li{padding:24px 0;border-top:1px solid var(--rule)}
+.posts a{font-size:21px;font-weight:500;color:var(--ink);text-decoration:none}
+.posts a:hover{color:var(--blue)}
+footer{border-top:1px solid var(--rule);padding:28px 24px;text-align:center;font-size:15px;color:var(--soft)}

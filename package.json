@@ -1,0 +1,19 @@
+{
+  "name": "profile",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "prepare": "node scripts/setup.mjs",
+    "check:private": "node scripts/check-private.mjs",
+    "test": "node --test",
+    "check": "npm run check:private && npm test",
+    "build": "node scripts/build.mjs",
+    "check:built": "node scripts/check-built.mjs",
+    "dev": "npm run build && node scripts/serve.mjs"
+  },
+  "dependencies": {
+    "markdown-it": "14.1.0"
+  }
+}
