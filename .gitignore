@@ -1,0 +1,18 @@
+node_modules/
+dist/
+
+# Never public
+drafts/
+private/
+.env
+.env.*
+*.pdf
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.csv
+
+.DS_Store
+Thumbs.db
+.claude/
