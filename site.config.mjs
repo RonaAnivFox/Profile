@@ -5,5 +5,5 @@ export default {
   linkedin: 'https://www.linkedin.com/in/rona-aniv-fox',
   blogTitle: 'Blog',
   // Google Analytics measurement ID, such as 'G-XXXXXXXXXX'. Empty means no tracking code at all.
-  analyticsId: '',
+  analyticsId: 'G-VHZ346B8WV',
 };
